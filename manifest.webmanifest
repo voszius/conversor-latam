@@ -1,0 +1,18 @@
+{
+  "name": "Convertir monedas de Latinoamérica",
+  "short_name": "Convertir monedas de L",
+  "description": "Convierte pesos, dólares, reales y más con la tasa del día. También puedes poner la TRM a mano. Gratis, sin registro ni claves.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#02040a",
+  "theme_color": "#070b16",
+  "lang": "es-CO",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

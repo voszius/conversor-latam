@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convertir monedas de Latinoamérica · Gratis</title>
+<meta name="description" content="Convierte pesos, dólares, reales y más con la tasa del día. También puedes poner la TRM a mano. Gratis, sin registro ni claves.">
+<meta name="theme-color" content="#070b16">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Convertir monedas de Latinoamérica">
+<meta property="og:description" content="Convierte pesos, dólares, reales y más con la tasa del día. También puedes poner la TRM a mano. Gratis, sin registro ni claves.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://voszius.github.io/conversor-latam/">
+<meta property="og:image" content="https://voszius.github.io/conversor-latam/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Convertir monedas de Latinoamérica">
+<meta name="twitter:description" content="Convierte pesos, dólares, reales y más con la tasa del día. También puedes poner la TRM a mano. Gratis, sin registro ni claves.">
+<meta name="twitter:image" content="https://voszius.github.io/conversor-latam/og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+<div class="app">
+  <header class="head">
+    <div class="topbar">
+      <p class="kicker">LatAm · Gratis</p>
+    </div>
+    <h1>De pesos a dólares, sin cuenta ni claves</h1>
+    <p>Escribe una cantidad y elige las monedas. Usamos una tasa pública del día, y si quieres <b>pones tú la TRM</b>. También funciona con la última tasa guardada en tu celular.</p>
+    <p class="privacy">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span><b>Gratis, sin registro y sin claves.</b> Tus datos se quedan en tu celular. Nada se envía a nuestros servidores.</span>
+    </p>
+  </header>
+  <main id="principal" tabindex="-1">
+
+    <div class="grid">
+      <section class="card">
+        <h2>Convierte</h2>
+        <p class="sub" id="status">Buscando la tasa del día…</p>
+        <form class="form">
+          <div class="field">
+            <label for="amount">Cantidad</label>
+            <input type="text" id="amount" inputmode="decimal" value="100">
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="from">De</label>
+              <select id="from"><option value="COP">COP</option>
+<option value="USD">USD</option>
+<option value="EUR">EUR</option>
+<option value="MXN">MXN</option>
+<option value="ARS">ARS</option>
+<option value="BRL">BRL</option>
+<option value="PEN">PEN</option>
+<option value="CLP">CLP</option>
+<option value="UYU">UYU</option>
+<option value="BOB">BOB</option>
+<option value="GBP">GBP</option>
+<option value="CAD">CAD</option></select>
+            </div>
+            <div class="field">
+              <label for="to">A</label>
+              <select id="to"><option value="COP">COP</option>
+<option value="USD">USD</option>
+<option value="EUR">EUR</option>
+<option value="MXN">MXN</option>
+<option value="ARS">ARS</option>
+<option value="BRL">BRL</option>
+<option value="PEN">PEN</option>
+<option value="CLP">CLP</option>
+<option value="UYU">UYU</option>
+<option value="BOB">BOB</option>
+<option value="GBP">GBP</option>
+<option value="CAD">CAD</option></select>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn" id="btn-swap">Intercambiar monedas</button>
+            <button type="button" class="btn" id="btn-refresh">Actualizar tasas</button>
+          </div>
+          <div class="family" id="chips" style="margin-top:8px"></div>
+          <div class="field" style="margin-top:8px">
+            <label for="manual">Tasa manual (1 moneda de origen = ? de destino)</label>
+            <input type="text" id="manual" inputmode="decimal" placeholder="Si no hay internet, escríbela aquí">
+          </div>
+        </form>
+      </section>
+      <section class="card" aria-live="polite">
+        <h2>Resultado</h2>
+        <p class="hero-num ok" id="hero">—</p>
+        <p class="sub" id="hero-sub"></p>
+        <div class="kv" id="kv"></div>
+      </section>
+    </div>
+
+  </main>
+  <footer class="foot">
+    <nav class="family" aria-label="Otras herramientas gratis">
+      <a href="https://voszius.github.io/planificador-deudas/">Salir de deudas</a>
+        <a href="https://voszius.github.io/cotizador-envios-colombia/">Cotizar envíos</a>
+        <a href="https://voszius.github.io/liquidacion-laboral-colombia/">Liquidación laboral</a>
+        <a href="https://voszius.github.io/cuenta-de-cobro/">Cuenta de cobro</a>
+        <a href="https://voszius.github.io/precio-de-venta/">Precio de venta</a>
+        <a href="https://voszius.github.io/comprimir-imagenes/">Comprimir imágenes</a>
+        <a href="https://voszius.github.io/ciclos-de-sueno/">Ciclos de sueño</a>
+        <a href="https://voszius.github.io/catalogo-whatsapp/">Catálogo WhatsApp</a>
+        <a href="https://voszius.github.io/dividir-cuenta/">Dividir la cuenta</a>
+        <a href="https://voszius.github.io/calculadora-credito/">Créditos e intereses</a>
+        <a href="https://voszius.github.io/hoja-de-vida/">Hoja de vida</a>
+    </nav>
+    <p>Gratis para siempre · Tus datos se quedan en tu celular · Hecho por <a href="https://github.com/voszius">Kevin Prado</a> · <a href="https://github.com/voszius/conversor-latam">Código en GitHub</a></p>
+  </footer>
+</div>
+<script src="common.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
